@@ -1,0 +1,472 @@
+{
+  "site": {
+    "name": "派凯蒙宁",
+    "brand": "Bilibili",
+    "role": "游戏工具 / 安卓工具作者",
+    "since": 2023,
+    "icp": "",
+    "updated": "2026-02-08",
+    "keywords": [
+      "游戏工具",
+      "我的世界插件",
+      "安卓工具",
+      "帧率解锁"
+    ],
+    "stack": [
+      "Java",
+      "C#",
+      "Python",
+      "Android",
+      "Lua",
+      "Windows",
+      "AHK"
+    ]
+  },
+  "projects": [
+    {
+      "id": "pcl2-restore",
+      "index": 1,
+      "title": "PCL2 下载功能恢复",
+      "subtitle": "恢复下载站与整合包功能",
+      "summary": "给 PCL2 装回被去掉的下载站和整合包功能，点一下就能用。",
+      "description": [
+        "新版启动器里下载和整合包功能被拿掉了。这个插件把两块补回来：在启动器里直接下游戏、搜整合包，不用再手动折腾。",
+        "安装方式是放进启动器目录后按说明点一下，不改启动器本体，卸载就删掉文件。"
+      ],
+      "highlights": [
+        "恢复下载站与整合包功能",
+        "不改启动器本体",
+        "点击即用，附卸载步骤"
+      ],
+      "status": "active",
+      "featured": false,
+      "hue": 95,
+      "monogram": "P",
+      "platform": [
+        "Windows"
+      ],
+      "tags": [
+        "我的世界",
+        "启动器",
+        "插件"
+      ],
+      "updated": "2025-12-18",
+      "cover": "assets/img/covers/pcl2-restore.jpg",
+      "video": "https://www.bilibili.com/video/BV1a7nc6GEkz/",
+      "links": [
+        {
+          "label": "下载（夸克网盘）",
+          "cta": "下载",
+          "kind": "download",
+          "url": "https://pan.quark.cn/s/68c5121887c1?pwd=jqpH",
+          "primary": true
+        }
+      ],
+      "category": "minecraft",
+      "categoryOrder": 0
+    },
+    {
+      "id": "mc-pokemon-plugin",
+      "index": 2,
+      "title": "宝可梦服 · 插件端",
+      "subtitle": "Paper / Folia 上玩宝可梦",
+      "summary": "在插件端跑宝可梦玩法，含极巨化，玩家不用装模组，进服就能抓。",
+      "description": [
+        "把宝可梦玩法做在服务端：精灵刷新、捕捉对战、极巨化、道馆和商店全在插件里跑，玩家不用装客户端模组，也不怕版本对不上。",
+        "支持到 26.2 版本，开服前按说明改一下世界名和刷新率即可；附常见报错排查表，刷不出精灵时按表查。"
+      ],
+      "highlights": [
+        "Paper / Folia 插件端，玩家免装模组",
+        "含极巨化、道馆、商店等玩法",
+        "支持 26.2 版本",
+        "附常见报错排查"
+      ],
+      "status": "active",
+      "featured": true,
+      "hue": 120,
+      "monogram": "宝",
+      "platform": [
+        "Windows 服务端",
+        "Linux 服务端"
+      ],
+      "tags": [
+        "我的世界",
+        "服务器插件",
+        "Java"
+      ],
+      "updated": "2026-02-05",
+      "cover": "assets/img/covers/mc-pokemon-plugin.jpg",
+      "video": "https://www.bilibili.com/video/BV1dSKJ6wEKp/",
+      "links": [
+        {
+          "label": "Modrinth 下载页",
+          "cta": "前往",
+          "kind": "site",
+          "url": "https://modrinth.com/plugin/pokedemo",
+          "primary": true
+        }
+      ],
+      "category": "minecraft",
+      "categoryOrder": 10
+    },
+    {
+      "id": "xingbugudi-unlock",
+      "index": 3,
+      "title": "星布谷地 · 解锁帧率",
+      "subtitle": "安卓原生 120 帧，免 ROOT",
+      "summary": "安卓机免 ROOT 解锁原生 120 帧，不是插帧，画面不糊。",
+      "description": [
+        "不改系统、不用 ROOT，按说明在手机上操作就能解开帧率上限，跑的是原生 120 帧而不是插帧。",
+        "附机型适配说明和还原方式，改完随时能改回去。"
+      ],
+      "highlights": [
+        "免 ROOT，原生 120 帧",
+        "不是插帧，画面不糊",
+        "附常见机型适配与还原"
+      ],
+      "status": "active",
+      "featured": true,
+      "hue": 270,
+      "monogram": "星",
+      "platform": [
+        "Android"
+      ],
+      "tags": [
+        "星布谷地",
+        "帧率",
+        "安卓"
+      ],
+      "updated": "2026-02-08",
+      "cover": "assets/img/covers/xingbugudi-unlock.jpg",
+      "video": "https://www.bilibili.com/video/BV1y4kWzcEA2/",
+      "links": [
+        {
+          "label": "下载（夸克网盘）",
+          "cta": "下载",
+          "kind": "download",
+          "url": "https://pan.quark.cn/s/f12ec6af95f7?pwd=1NXv",
+          "primary": true
+        }
+      ],
+      "category": "petitplanet",
+      "categoryOrder": 10
+    },
+    {
+      "id": "genshin-slim",
+      "index": 4,
+      "title": "原神 · 瘦身工具",
+      "subtitle": "电脑版清理冗余文件",
+      "summary": "扫出冗余资源再删，140 GB 能压到 90 GB，最多省 80 GB。",
+      "description": [
+        "版本更新后旧资源会一直留在本地，攒下来非常占盘。工具把可删的冗余文件扫出来列成清单，确认后再动手。",
+        "只处理能重新下载的资源，删完给恢复方法；注意删完别再用官方修复，否则会一次性重新下回来。"
+      ],
+      "highlights": [
+        "140 GB 可压到 90 GB",
+        "先给清单再删，不盲删",
+        "只清理可重新下载的资源",
+        "附恢复方法"
+      ],
+      "status": "active",
+      "featured": false,
+      "hue": 45,
+      "monogram": "原",
+      "platform": [
+        "Windows"
+      ],
+      "tags": [
+        "原神",
+        "资源清理",
+        "Windows"
+      ],
+      "updated": "2026-02-01",
+      "cover": "assets/img/covers/genshin-slim.jpg",
+      "video": "https://www.bilibili.com/video/BV1rx4n6FELa/",
+      "links": [
+        {
+          "label": "下载（夸克网盘）",
+          "cta": "下载",
+          "kind": "download",
+          "url": "https://pan.quark.cn/s/79760f59f1de?pwd=VcKj",
+          "primary": true
+        }
+      ],
+      "category": "genshin",
+      "categoryOrder": 10
+    },
+    {
+      "id": "yan-yun-toolbox",
+      "index": 5,
+      "title": "燕云十六声 · 画质工具箱",
+      "subtitle": "解锁视角 / 去雾 / DLSS 优化",
+      "summary": "解除视角限制、去掉雾效、按需关掉 DLSS，风景和战斗帧率一起提上去。",
+      "description": [
+        "把画质项做成开关：视角不再被卡住，雾效去掉后远处的山体和建筑清楚很多，DLSS 也能按场景自动关掉。",
+        "改动只落在本地配置文件，按说明替换即可；游戏更新后重新应用一次，不用重装。"
+      ],
+      "highlights": [
+        "解锁视角转动限制",
+        "去雾 + 自动关闭 DLSS",
+        "风景与战斗兼顾的画质设置",
+        "游戏更新后可重新应用"
+      ],
+      "status": "active",
+      "featured": true,
+      "hue": 195,
+      "monogram": "燕",
+      "platform": [
+        "Windows"
+      ],
+      "tags": [
+        "燕云十六声",
+        "画质调整",
+        "帧率"
+      ],
+      "updated": "2026-01-22",
+      "cover": "assets/img/covers/yan-yun-toolbox.jpg",
+      "video": "https://www.bilibili.com/video/BV1tw4q6DE5e/",
+      "links": [
+        {
+          "label": "下载（夸克网盘）",
+          "cta": "下载",
+          "kind": "download",
+          "url": "https://pan.quark.cn/s/185197b4b1c0?pwd=ipck",
+          "primary": true
+        }
+      ],
+      "category": "yanyun",
+      "categoryOrder": 10
+    },
+    {
+      "id": "gta5-launch-fix",
+      "index": 6,
+      "title": "GTA5 · 启动异常处理",
+      "subtitle": "无法启动 / 卡输入法",
+      "summary": "处理 PC 版最常见的启动失败和卡输入法问题，按现象对步骤走。",
+      "description": [
+        "整理了几种最常见的情况：点开始没反应、无限加载、进去就卡在输入法。按现象找对应步骤，不用一个个试。",
+        "文件取自原版，替换前提示备份；处理完还是进不去，多半是运行库或驱动的问题，说明里也写了怎么判断。"
+      ],
+      "highlights": [
+        "无法启动 / 无限加载 / 卡输入法",
+        "按现象对应处理步骤",
+        "原版提取文件，替换前备份"
+      ],
+      "status": "active",
+      "featured": false,
+      "hue": 25,
+      "monogram": "G",
+      "platform": [
+        "Windows"
+      ],
+      "tags": [
+        "GTA5",
+        "修复",
+        "Windows"
+      ],
+      "updated": "2025-12-05",
+      "cover": "assets/img/covers/gta5-launch-fix.jpg",
+      "video": "https://www.bilibili.com/video/BV1ug1Qz4Eb2/",
+      "links": [
+        {
+          "label": "下载（夸克网盘）",
+          "cta": "下载",
+          "kind": "download",
+          "url": "https://pan.quark.cn/s/a44987258054?pwd=PuB1",
+          "primary": true
+        }
+      ],
+      "category": "gta",
+      "categoryOrder": 10
+    },
+    {
+      "id": "anti-systemhelper",
+      "index": 7,
+      "title": "安卓 · 解除 SystemHelper",
+      "subtitle": "ROOT / 免 ROOT 三套方案",
+      "summary": "针对小米及大部分安卓机，三种方法一键解除 SystemHelper，懒人包直接用。",
+      "description": [
+        "提供 ROOT 与免 ROOT 三种处理方式，按机型挑一种，一键生效，不用自己翻设置逐项关。",
+        "小米和大部分安卓机型都适配，处理完可以按说明恢复。"
+      ],
+      "highlights": [
+        "ROOT / 免 ROOT 三种方案",
+        "一键生效，不用逐项设置",
+        "针对小米及大部分安卓机型"
+      ],
+      "status": "active",
+      "featured": false,
+      "hue": 215,
+      "monogram": "盾",
+      "platform": [
+        "Android"
+      ],
+      "tags": [
+        "安卓",
+        "系统",
+        "工具"
+      ],
+      "updated": "2025-11-30",
+      "cover": "assets/img/covers/anti-systemhelper.jpg",
+      "video": "https://www.bilibili.com/video/BV1RS4L6MEvU/",
+      "links": [
+        {
+          "label": "下载（夸克网盘）",
+          "cta": "下载",
+          "kind": "download",
+          "url": "https://pan.quark.cn/s/4f76799d767d?pwd=UgY1",
+          "primary": true
+        }
+      ],
+      "category": "android",
+      "categoryOrder": 10
+    },
+    {
+      "id": "phantom-blade-toolbox",
+      "index": 8,
+      "title": "影之刃零 · 懒人工具箱",
+      "subtitle": "画质与视角参数面板",
+      "summary": "把画质、视角、性能参数集中成一个面板，勾选即生效，改前自动备份。",
+      "description": [
+        "单机游戏的参数散在几个配置文件里，手动改容易改坏。工具箱把这些项做成面板，勾选保存就行，不用记键名。",
+        "提供一键还原；游戏更新后有个别项失效，重新应用一次即可，不影响存档。"
+      ],
+      "highlights": [
+        "画质 / 视角 / 性能集中管理",
+        "改前备份，一键还原",
+        "不修改存档文件"
+      ],
+      "status": "active",
+      "featured": false,
+      "hue": 355,
+      "monogram": "影",
+      "platform": [
+        "Windows"
+      ],
+      "tags": [
+        "影之刃零",
+        "工具箱",
+        "单机"
+      ],
+      "updated": "2026-01-08",
+      "cover": "assets/img/covers/phantom-blade-toolbox.jpg",
+      "video": "https://www.bilibili.com/video/BV1GQsd6GEnC/",
+      "links": [
+        {
+          "label": "下载（夸克网盘）",
+          "cta": "下载",
+          "kind": "download",
+          "url": "https://pan.quark.cn/s/3a383c34de6b?pwd=ejZY",
+          "primary": true
+        }
+      ],
+      "category": "phantomblade",
+      "categoryOrder": 10
+    },
+    {
+      "id": "dafeiyu-local",
+      "index": 9,
+      "title": "大肥鱼 · 本地部署",
+      "subtitle": "无需 token，手机电脑都能跑",
+      "summary": "不申请 token 就能在本机跑起大肥鱼，能刷 B 站、发评论。",
+      "description": [
+        "省掉申请 token 那一步：手机或电脑一键本地部署，装完直接跑，刷 B 站、看内容、发评论都在本机完成。",
+        "普通显卡就能带动，不用额外买卡；附依赖清单和常见报错处理。"
+      ],
+      "highlights": [
+        "无需 token，一键部署",
+        "手机 / 电脑都能跑",
+        "本地运行，刷 B 站 + 发评论",
+        "附依赖清单与常见报错"
+      ],
+      "status": "beta",
+      "featured": false,
+      "hue": 330,
+      "monogram": "鱼",
+      "platform": [
+        "Windows",
+        "Android"
+      ],
+      "tags": [
+        "本地部署",
+        "自动化",
+        "工具"
+      ],
+      "updated": "2026-01-15",
+      "cover": "assets/img/covers/dafeiyu-local.jpg",
+      "video": "https://www.bilibili.com/video/BV17Ps56PEUS/",
+      "links": [
+        {
+          "label": "下载（夸克网盘）",
+          "cta": "下载",
+          "kind": "download",
+          "url": "https://pan.quark.cn/s/bae7456755ab?pwd=ahkD",
+          "primary": true
+        }
+      ],
+      "category": "other",
+      "categoryOrder": 10
+    }
+  ],
+  "categories": [
+    {
+      "id": "minecraft",
+      "name": "我的世界"
+    },
+    {
+      "id": "petitplanet",
+      "name": "星布谷地"
+    },
+    {
+      "id": "genshin",
+      "name": "原神"
+    },
+    {
+      "id": "yanyun",
+      "name": "燕云"
+    },
+    {
+      "id": "gta",
+      "name": "GTA"
+    },
+    {
+      "id": "android",
+      "name": "安卓手机"
+    },
+    {
+      "id": "phantomblade",
+      "name": "影之刃零"
+    },
+    {
+      "id": "other",
+      "name": "其他工具"
+    }
+  ],
+  "modpacks": {
+    "categories": [
+      {
+        "id": "technology",
+        "name": "科技"
+      },
+      {
+        "id": "magic",
+        "name": "魔法"
+      },
+      {
+        "id": "adventure",
+        "name": "冒险"
+      }
+    ],
+    "entries": [],
+    "editions": [
+      {
+        "id": "java",
+        "name": "Java版"
+      },
+      {
+        "id": "bedrock",
+        "name": "基岩版"
+      }
+    ]
+  }
+}
