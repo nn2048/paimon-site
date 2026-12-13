@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>派凯蒙宁 · 游戏与工具</title>
+<meta name="description" content="游戏工具、安卓工具、服务器插件与修复工具的项目合集。">
+<meta name="theme-color" content="#101114">
+<meta property="og:type" content="website">
+<meta property="og:title" content="派凯蒙宁 · 游戏与工具">
+<meta property="og:description" content="游戏工具、安卓工具、服务器插件与修复工具。">
+<meta property="og:image" content="assets/img/og.png">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>(function(){try{var q=new URLSearchParams(location.search).get('theme'),s=q||localStorage.getItem('atlas-theme');if(s!=='light'&&s!=='dark'){s=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches)?'light':'dark';}document.documentElement.dataset.theme=s;}catch(e){}})();</script>
+</head>
+<body>
+<a class="skip" href="#projects">跳到项目列表</a>
+<header class="header" id="top">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="派凯蒙宁首页"><img class="brand-mark" src="assets/img/brand-logo.webp" alt="" width="48" height="48"><span><strong id="brand-name">派凯蒙宁</strong><small id="brand-en">Bilibili</small></span></a>
+    <div class="search" role="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="search" type="search" placeholder="搜索项目、游戏、工具…" autocomplete="off" spellcheck="false" aria-label="搜索项目"></div>
+    <button class="theme" id="theme" type="button" aria-label="切换浅色主题" title="切换主题"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19m0-14-1.5 1.5m-11 11L5 19"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></svg></button>
+    <p class="resource-policy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4 3.3 7 8 9 4.7-2 8-5 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg><span>所有资源完全免费<span class="policy-separator"> · </span>禁止倒卖/二次分发<span class="policy-separator"> · </span>不接受赞助</span></p>
+  </div>
+</header>
+<main class="container main" id="projects">
+  <section id="library" aria-labelledby="page-title">
+    <div class="page-head"><div><div class="eyebrow"><span></span> PROJECT LIBRARY</div><h1 id="page-title">全部项目</h1><p class="count" id="count" aria-live="polite">正在加载…</p></div><a class="modpack-entry" id="modpack-entry" href="#modpacks">
+      <span class="entry-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M4 14 24 4l20 10v20L24 44 4 34Z" fill="#163e2b" stroke="#c4f3b1" stroke-width="1.4" stroke-linejoin="round"/><path d="M4 14 24 4l20 10-20 10Z" fill="#b6e78c"/><path d="m4 14 20 10v8l-5-2v-4l-5-3v4L9 25v-4l-5-3Z" fill="#80bc64"/><path d="m24 24 20-10v7l-5 3v4l-5 2v-4l-5 3v4l-5 2Z" fill="#5e9c50"/><path d="m4 26 20 10 20-10v8L24 44 4 34Z" fill="#996c48"/><path d="M24 24v20" stroke="#183b29" stroke-opacity=".65" stroke-width="1.4"/><path d="m15 9 6 3 6-3m-1 8 6 3 5-3M9 31l5 2m17 4 5-3" stroke="#183b29" stroke-opacity=".35" stroke-width="2"/></svg></span>
+      <span class="entry-copy"><strong>点击打开我的世界整合包专项页面</strong><small>科技 · 魔法 · 冒险</small></span>
+      <span class="entry-cta">进入专区<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span>
+    </a></div>
+    <div class="library-controls"><div class="filters" id="chips" aria-label="游戏与工具分类"></div><label class="sort"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M5 7h14M5 12h10M5 17h6"/></svg><select id="sort" aria-label="排序方式"><option value="default">默认排序</option><option value="updated">最近更新</option><option value="name">按名称</option></select><svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></label></div>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty" hidden><h2>没有匹配的项目</h2><button class="btn btn--ghost" id="reset" type="button">清空筛选</button></div>
+    <div class="empty" id="load-error" hidden><h2>项目加载失败</h2><button class="btn btn--ghost" onclick="location.reload()">重新加载</button></div>
+    <noscript><p class="empty">请启用 JavaScript 后刷新页面。</p></noscript>
+  </section>
+  <section id="modpacks" aria-labelledby="modpacks-title" hidden>
+    <a class="back-link" href="#top">← 返回派凯蒙宁</a>
+    <div class="pack-heading"><div class="eyebrow"><span></span> MINECRAFT MODPACKS</div><h1 id="modpacks-title">我的世界整合包</h1></div>
+    <div class="pack-filter-bar"><nav class="filters pack-editions" id="pack-editions" aria-label="游戏版本"></nav><span class="pack-filter-divider" aria-hidden="true"></span><nav class="filters pack-filters" id="pack-chips" aria-label="整合包类型"></nav></div>
+    <div id="pack-grid" class="grid"></div>
+    <div class="empty pack-empty" id="pack-empty"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5v8l-9 5-9-5V8l9-5Zm0 10 9-5M12 13 3 8m9 5v8"/></svg><h2>暂无整合包资源</h2></div>
+  </section>
+</main>
+<footer class="container footer"><span>© <span id="year">2026</span> <span id="footer-name">派凯蒙宁</span></span><a href="#top">回到顶部 ↑</a></footer>
+<dialog id="modal" class="modal" aria-labelledby="modal-title" aria-describedby="modal-desc"><div class="modal-inner"><button type="button" class="close" id="close" aria-label="关闭详情"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><div id="modal-content"></div></div></dialog>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>
