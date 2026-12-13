@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>页面不存在 · 派凯蒙宁</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#090a0c">
+<link rel="icon" type="image/png" href="assets/img/favicon.png" sizes="64x64">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>
+  (function () {
+    try {
+      var saved = localStorage.getItem('atlas-theme');
+      if (saved !== 'light' && saved !== 'dark') {
+        saved = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      }
+      document.documentElement.setAttribute('data-theme', saved);
+    } catch (e) {}
+  })();
+</script>
+<style>
+  .nf {
+    min-height: 78vh;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    padding: 60px 0;
+  }
+  .nf__code {
+    font-family: var(--font-mono);
+    font-size: clamp(72px, 18vw, 150px);
+    line-height: 1;
+    font-weight: 600;
+    letter-spacing: -0.06em;
+    color: var(--text);
+    opacity: 0.16;
+  }
+  .nf__title {
+    margin-top: 8px;
+    font-size: clamp(20px, 3vw, 26px);
+    letter-spacing: -0.02em;
+  }
+  .nf__text {
+    margin-top: 10px;
+    color: var(--text-2);
+    font-size: 14.5px;
+  }
+  .nf__actions {
+    margin-top: 26px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+</style>
+</head>
+<body>
+<main class="nf container">
+  <div>
+    <p class="nf__code" aria-hidden="true">404</p>
+    <h1 class="nf__title">这个页面不在了</h1>
+    <p class="nf__text">可能链接拼错了，或者项目已经搬家。回首页看看还在的。</p>
+    <div class="nf__actions">
+      <a class="btn btn--primary" href="./">回到首页</a>
+      <a class="btn btn--ghost" href="./#projects">浏览全部项目</a>
+    </div>
+  </div>
+</main>
+</body>
+</html>
