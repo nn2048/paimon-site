@@ -1,0 +1,13 @@
+# Cloudflare Pages / Netlify 会读取这个文件（阿里云 OSS、Nginx 不会，用 deploy/nginx.conf）
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: geolocation=(), microphone=(), camera=()
+  Cache-Control: public, max-age=0, must-revalidate
+
+/assets/*
+  Cache-Control: public, max-age=86400
+
+/data/*
+  Cache-Control: public, max-age=300, must-revalidate
