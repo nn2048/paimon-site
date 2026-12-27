@@ -5,7 +5,7 @@
     "role": "游戏工具 / 安卓工具作者",
     "since": 2023,
     "icp": "",
-    "updated": "2026-02-08",
+    "updated": "2026-12-27",
     "keywords": [
       "游戏工具",
       "我的世界插件",
@@ -405,6 +405,48 @@
         }
       ],
       "category": "other",
+      "categoryOrder": 10
+    },
+    {
+      "id": "background-listen",
+      "index": 10,
+      "title": "后台运行 · 熄屏听",
+      "subtitle": "红果熄屏也能接着听",
+      "summary": "让红果这类短剧软件在后台继续播放，熄屏了也能接着听，不用亮着屏幕。",
+      "description": [
+        "短剧软件一锁屏就停，听着听着就断了。这个工具让前台软件转到后台继续运行，红果熄屏也能听。",
+        "懒人版整理好了，点开就能用；附配置说明。"
+      ],
+      "highlights": [
+        "熄屏 / 锁屏后继续播放",
+        "切到别处、回消息都不中断",
+        "点开即用的懒人版"
+      ],
+      "status": "active",
+      "featured": false,
+      "hue": 262,
+      "monogram": "听",
+      "platform": [
+        "Android"
+      ],
+      "tags": [
+        "安卓",
+        "后台播放",
+        "工具"
+      ],
+      "updated": "2026-12-27",
+      "cover": "assets/img/covers/hongguo-background.jpg",
+      "video": "https://www.bilibili.com/video/BV1iN2EzyEXW/",
+      "links": [
+        {
+          "label": "下载（夸克网盘）",
+          "cta": "下载",
+          "kind": "download",
+          "url": "https://pan.quark.cn/s/1bd886703b51?pwd=9WQS",
+          "primary": true
+        }
+      ],
+      "category": "android",
       "categoryOrder": 10
     }
   ],
