@@ -5,7 +5,7 @@
     "role": "游戏工具 / 安卓工具作者",
     "since": 2023,
     "icp": "",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "keywords": [
       "游戏工具",
       "我的世界插件",
@@ -447,6 +447,48 @@
         }
       ],
       "category": "android",
+      "categoryOrder": 10
+    },
+    {
+      "id": "bili-video-downloader",
+      "index": 11,
+      "title": "B站视频下载器",
+      "subtitle": "粘贴链接就能下",
+      "summary": "把 B 站视频链接粘进去，选好清晰度点下载，文件就落到本地。",
+      "description": [
+        "一个很简单的下载器：粘贴链接、选清晰度、点下载，进度条走完文件就到本地了，旁边有「打开文件夹」。",
+        "界面没怎么美化，功能先做够用；也支持普通网页视频。"
+      ],
+      "highlights": [
+        "粘贴链接直接下载",
+        "B 站视频与网页视频都支持",
+        "点开即用，无需配置"
+      ],
+      "status": "active",
+      "featured": false,
+      "hue": 200,
+      "monogram": "下",
+      "platform": [
+        "Windows"
+      ],
+      "tags": [
+        "B站",
+        "下载器",
+        "Windows"
+      ],
+      "updated": "2026-12-28",
+      "cover": "assets/img/covers/bili-video-downloader.jpg",
+      "video": "https://www.bilibili.com/video/BV1Aq1ZzAEPv/",
+      "links": [
+        {
+          "label": "下载（夸克网盘）",
+          "cta": "下载",
+          "kind": "download",
+          "url": "https://pan.quark.cn/s/39ed50bdf6c7?pwd=uyJt",
+          "primary": true
+        }
+      ],
+      "category": "other",
       "categoryOrder": 10
     }
   ],
